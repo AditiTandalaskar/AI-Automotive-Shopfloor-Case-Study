@@ -47,7 +47,7 @@ Each paper is summarised as problem, method and result, and tagged by evidence l
 
 ## Author
 
-**Aditi Tandalaskar** · B.Tech in Artificial Intelligence and Data Science · Pune, India
+**Aditi Tandalaskar** · B.Tech in Artificial Intelligence and Data Science · Chhatrapati Sambhajinagar, India
 
 This is part of a manufacturing analytics portfolio alongside [CycleTrack Production Management System](https://github.com/AditiTandalaskar/CycleTrack-Production-Management-System) and [Demand-to-Delivery Supplier–OEM Analytics](https://github.com/AditiTandalaskar/Demand-to-Delivery-Supplier-OEM-Analytics).
 
