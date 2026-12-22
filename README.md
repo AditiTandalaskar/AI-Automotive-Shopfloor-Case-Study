@@ -16,6 +16,8 @@ How is automotive manufacturing using data and AI to improve quality and uptime,
 
 ![Evidence level of the 12 reviewed papers](charts/evidence-levels.png)
 
+**Evidence level of the 12 papers:** only 2 report results from a running plant (P7, P10), 2 are pilots (P8, P11), 3 are lab-only studies (P4–P6) and 5 are reviews (P1–P3, P9, P12).
+
 ## Scope
 
 | Area | Papers |
