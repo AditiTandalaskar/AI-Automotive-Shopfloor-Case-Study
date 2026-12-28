@@ -103,7 +103,15 @@ The benefits are real, but the production successes in this review come from nar
 | Weld-quality prediction | 800,000+ welds monitored in one plant (P7) | Production, narrow scope |
 | Digital twins and OEE | 87.56% downtime reduction in one plant, no ML (P10) | Production, no AI |
 
+**Figures** (all values are as reported in the papers; nothing is estimated)
+
 ![Evidence level of the 12 reviewed papers](charts/evidence-levels.png)
+
+![Lab vs plant results](charts/lab-vs-plant.png)
+
+*Metrics differ (accuracy, mAP, F1), so this chart shows direction rather than an exact gap.*
+
+![Evidence maturity by area](charts/maturity-by-area.png)
 
 ## 6. What I expected vs what I found
 
