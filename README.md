@@ -14,9 +14,21 @@ How is automotive manufacturing using data and AI to improve quality and uptime,
 2. **Production success comes from narrow scope.** A weld-quality model in a pickup-truck plant monitored 800,000+ spot welds on eight weld spots and flagged 247 vehicles with cold welds that random sampling would likely have missed.
 3. **Data comes before AI.** A sensor-based digital twin with no machine learning reported an 87.56% reduction in downtime. For most small and mid-size suppliers, the first step is structured, trustworthy production data.
 
+## Charts
+
+All values are taken from the 12 papers as reported; nothing is estimated or simulated.
+
+**Figure 1. Evidence level of the 12 papers.** Only 2 report results from a running plant (P7, P10), 2 are pilots (P8, P11), 3 are lab-only studies (P4–P6) and 5 are reviews (P1–P3, P9, P12).
+
 ![Evidence level of the 12 reviewed papers](charts/evidence-levels.png)
 
-**Evidence level of the 12 papers:** only 2 report results from a running plant (P7, P10), 2 are pilots (P8, P11), 3 are lab-only studies (P4–P6) and 5 are reviews (P1–P3, P9, P12).
+**Figure 2. Evidence settings behind the reported results.** Each study's own metric, shown beside its data and evidence level. Accuracy, mAP and F1 measure different things, so this is not a performance comparison: it shows that the highest scores come from curated lab data, while the weld results come from a pilot (P8) and a live deployment (P7).
+
+![Evidence settings behind the reported results](charts/evidence-settings.png)
+
+**Figure 3. Maturity by area.** Only weld-quality prediction (P7) and digital twins (P10) have evidence from a running plant, and P10 used no machine learning.
+
+![Evidence maturity by area](charts/maturity-by-area.png)
 
 ## Scope
 
@@ -45,7 +57,7 @@ Each paper is summarised as problem, method and result, and tagged by evidence l
 | `case-study.md` | Same content, readable on GitHub |
 | `paper-notes.csv` | The 12 papers with problem, method, result and evidence level |
 | `references.bib` | Citations in BibTeX (Zotero/Mendeley/LaTeX) |
-| `charts/` | Figures used in the case study |
+| `charts/` | The three figures: evidence levels, evidence settings, maturity by area |
 
 ## Author
 

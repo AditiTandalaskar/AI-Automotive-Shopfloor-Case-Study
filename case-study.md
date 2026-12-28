@@ -103,16 +103,6 @@ The benefits are real, but the production successes in this review come from nar
 | Weld-quality prediction | 800,000+ welds monitored in one plant (P7) | Production, narrow scope |
 | Digital twins and OEE | 87.56% downtime reduction in one plant, no ML (P10) | Production, no AI |
 
-**Figures** (all values are as reported in the papers; nothing is estimated)
-
-![Evidence level of the 12 reviewed papers](charts/evidence-levels.png)
-
-![Evidence settings behind the reported results](charts/evidence-settings.png)
-
-*Each study's own metric as reported. Accuracy, mAP and F1 measure different things, so this is not a performance comparison: it shows the evidence context behind each result (P8 is a pilot on plant data; P7 is a live deployment).*
-
-![Evidence maturity by area](charts/maturity-by-area.png)
-
 ## 6. What I expected vs what I found
 
 | Expectation | Finding |
@@ -156,7 +146,23 @@ For a mid-size automotive supplier, the evidence points to starting with data fo
 4. **Instrument one critical machine.** Add a low-cost current or vibration sensor to the machine with the most tool-related stops, and log tool changes so failures can be labelled (P1, P2).
 5. **Evaluate honestly.** Report missed defects, false alarms and F1 rather than accuracy alone, and plan for retraining when tools or materials change (P7, P8).
 
-## 9. Limitations
+## 9. Charts
+
+All three charts are drawn from the values reported in the 12 papers (Section 3); none of the numbers are estimated or simulated.
+
+**Figure 1. Evidence level of the 12 papers.** Five papers are reviews, three use lab data, two are pilots and two report results from a running plant.
+
+![Evidence level of the 12 reviewed papers](charts/evidence-levels.png)
+
+**Figure 2. Evidence settings behind the reported results.** Each study's own metric is shown as reported, beside its data and evidence level. Accuracy, mAP and F1 measure different things, so the figure is not a performance comparison. It shows that the highest scores come from curated lab datasets, while the weld studies come from a pilot on plant data (P8, F1 0.75) and a live deployment (P7). It does not show that real-world models are necessarily less accurate.
+
+![Evidence settings behind the reported results](charts/evidence-settings.png)
+
+**Figure 3. Maturity by area.** Each circle counts the papers in an area at each evidence level. Only weld-quality prediction (P7) and digital twins (P10) reach production, and P10 used no machine learning.
+
+![Evidence maturity by area](charts/maturity-by-area.png)
+
+## 10. Limitations
 
 - **Scope:** 12 papers, about three per area, mostly open-access.
 - **Curated datasets:** the highest scores come from public or lab image sets rather than live lines (P4, P5, P6).
