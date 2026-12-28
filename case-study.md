@@ -107,9 +107,9 @@ The benefits are real, but the production successes in this review come from nar
 
 ![Evidence level of the 12 reviewed papers](charts/evidence-levels.png)
 
-![Lab vs plant results](charts/lab-vs-plant.png)
+![Evidence settings behind the reported results](charts/evidence-settings.png)
 
-*Metrics differ (accuracy, mAP, F1), so this chart shows direction rather than an exact gap.*
+*Each study's own metric as reported. Accuracy, mAP and F1 measure different things, so this is not a performance comparison: it shows the evidence context behind each result (P8 is a pilot on plant data; P7 is a live deployment).*
 
 ![Evidence maturity by area](charts/maturity-by-area.png)
 
@@ -118,7 +118,7 @@ The benefits are real, but the production successes in this review come from nar
 | Expectation | Finding |
 | --- | --- |
 | AI is already widespread in automotive plants | Industry 4.0 adoption in Indian automotive is cited at about 17% (P12) |
-| Higher accuracy means a better system | 99.86% on curated images (P5) says less than an F1 of 0.75 on raw plant data (P8) |
+| Higher accuracy means a better system | 99.86% on curated images (P5) says little about messy plant data, where a pilot reported an F1 of 0.75 (P8) |
 | AI is deployed plant-wide | The largest production success covered eight weld spots on two robots (P7) |
 | Results require AI | A sensor-based twin without ML delivered a large downtime reduction (P10) |
 | A trained model stays accurate | Models degrade as tools, materials and schedules change (P3, P9) |
@@ -135,7 +135,7 @@ The literature agrees on *what* AI can do; results differ on *how well* it works
 
 **Where it differs**
 
-- **Lab vs plant:** 97–99.9% on curated datasets (P5, P6) against an F1 of 0.75 on raw plant data (P8).
+- **Lab vs plant:** lab studies report 97–99.9% accuracy on curated datasets (P5, P6), while a pilot on raw plant data with rare defects reported an F1 of 0.75 (P8). The metrics differ, so this shows a change in setting and difficulty, not a direct score gap.
 - **Narrow vs broad scope:** the one production AI success worked because its scope was narrow and the model was retrained with production data (P7).
 - **Visibility vs prediction:** some of the largest gains came from monitoring alone, before any ML (P10).
 

@@ -10,7 +10,7 @@ How is automotive manufacturing using data and AI to improve quality and uptime,
 
 ## Key findings
 
-1. **Strong in the lab, harder in the plant.** Casting-defect models reach 97–99.9% on curated image sets, while a weld-fault model on raw plant data reached an F1 of 0.75, partly through shortcut learning.
+1. **Strong in the lab, harder in the plant.** Casting-defect models report 97–99.9% accuracy on curated image sets, while a pilot weld-fault model on raw plant data with rare defects reported an F1 of 0.75, partly helped by shortcut learning. The metrics differ, so this reflects a harder setting, not a direct score gap.
 2. **Production success comes from narrow scope.** A weld-quality model in a pickup-truck plant monitored 800,000+ spot welds on eight weld spots and flagged 247 vehicles with cold welds that random sampling would likely have missed.
 3. **Data comes before AI.** A sensor-based digital twin with no machine learning reported an 87.56% reduction in downtime. For most small and mid-size suppliers, the first step is structured, trustworthy production data.
 
